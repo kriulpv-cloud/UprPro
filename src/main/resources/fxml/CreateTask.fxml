@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane prefHeight="460.0" prefWidth="440.0"
+            styleClass="root-pane"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.detask.controller.CreateTaskController">
+
+    <VBox spacing="14"
+          AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+        <padding><Insets top="28" bottom="28" left="36" right="36"/></padding>
+
+        <Label text="Создать задачу" styleClass="form-title"/>
+        <Separator/>
+
+        <Label text="Название задачи:" styleClass="field-label"/>
+        <TextField fx:id="taskNameField" promptText="Введите название задачи" styleClass="text-field"/>
+
+        <Label text="Описание:" styleClass="field-label"/>
+        <TextArea fx:id="descriptionArea" promptText="Описание задачи..."
+                  prefRowCount="3" styleClass="text-area" wrapText="true"/>
+
+        <Label text="Исполнитель:" styleClass="field-label"/>
+        <ComboBox fx:id="assignerCombo" promptText="Выберите исполнителя"
+                  styleClass="combo-box" maxWidth="Infinity"/>
+
+        <Label text="Планируемая дата выполнения:" styleClass="field-label"/>
+        <DatePicker fx:id="endDatePicker" styleClass="date-picker" maxWidth="Infinity"/>
+
+        <Label fx:id="errorLabel" styleClass="error-label" visible="false" wrapText="true"/>
+
+        <Region VBox.vgrow="ALWAYS"/>
+
+        <HBox spacing="12" alignment="CENTER_RIGHT">
+            <Button text="Отмена"  onAction="#cancel"     styleClass="secondary-button" prefWidth="100" prefHeight="36"/>
+            <Button text="Создать" onAction="#createTask" styleClass="primary-button"   prefWidth="120" prefHeight="36"/>
+        </HBox>
+    </VBox>
+</AnchorPane>

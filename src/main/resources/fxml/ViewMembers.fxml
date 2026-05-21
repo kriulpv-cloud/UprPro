@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane prefHeight="420.0" prefWidth="560.0"
+            styleClass="root-pane"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.detask.controller.ViewMembersController">
+
+    <VBox spacing="14"
+          AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+        <padding><Insets top="24" bottom="24" left="28" right="28"/></padding>
+
+        <Label text="Участники команды" styleClass="form-title"/>
+        <Separator/>
+
+        <TableView fx:id="membersTable" VBox.vgrow="ALWAYS" styleClass="data-table">
+            <columns>
+                <TableColumn fx:id="emailColumn" text="Почта"         prefWidth="300"/>
+                <TableColumn fx:id="roleColumn"  text="Роль в команде" prefWidth="200"/>
+            </columns>
+            <placeholder><Label text="Нет участников" styleClass="field-label"/></placeholder>
+        </TableView>
+
+        <HBox alignment="CENTER_RIGHT">
+            <Button text="Закрыть" onAction="#close" styleClass="secondary-button" prefWidth="100" prefHeight="36"/>
+        </HBox>
+    </VBox>
+</AnchorPane>

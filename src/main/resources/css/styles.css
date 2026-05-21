@@ -1,0 +1,359 @@
+/* ============================================================
+   DeTask — Global Stylesheet
+   Color palette: light khaki / olive tones
+   ============================================================ */
+
+/* ---- Root / Background ---- */
+.root-pane {
+    -fx-background-color: #f5f2e8;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* ---- Logo / Brand ---- */
+.logo-text {
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5a6e2a;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.subtitle-text {
+    -fx-font-size: 13px;
+    -fx-text-fill: #7a8a50;
+}
+
+/* ---- Navigation Bar ---- */
+.nav-bar {
+    -fx-background-color: #6b7c3a;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0, 0, 2);
+}
+
+.brand-row {
+    -fx-background-color: #5a6e2a;
+}
+
+.nav-logo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f5f2e8;
+}
+
+.nav-team-name {
+    -fx-font-size: 16px;
+    -fx-text-fill: #d8e0b0;
+    -fx-font-weight: bold;
+}
+
+.nav-user-info {
+    -fx-font-size: 12px;
+    -fx-text-fill: #c8d090;
+}
+
+.action-bar {
+    -fx-background-color: #7a8c42;
+}
+
+/* ---- Buttons ---- */
+.primary-button {
+    -fx-background-color: #6b7c3a;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 8 18 8 18;
+}
+
+.primary-button:hover {
+    -fx-background-color: #5a6e2a;
+}
+
+.primary-button:pressed {
+    -fx-background-color: #4a5e1a;
+}
+
+.secondary-button {
+    -fx-background-color: #c8c8a0;
+    -fx-text-fill: #3a4a1a;
+    -fx-font-size: 13px;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 8 18 8 18;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #b8b890;
+}
+
+.action-button {
+    -fx-background-color: #8a9a5b;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+    -fx-padding: 6 14 6 14;
+}
+
+.action-button:hover {
+    -fx-background-color: #7a8a4b;
+}
+
+.action-button-danger {
+    -fx-background-color: #c0614a;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+    -fx-padding: 6 14 6 14;
+}
+
+.action-button-danger:hover {
+    -fx-background-color: #a0513a;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f0eed8;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-padding: 6 12 6 12;
+    -fx-background-radius: 4;
+    -fx-border-color: #a0b060;
+    -fx-border-radius: 4;
+}
+
+.nav-button:hover {
+    -fx-background-color: #8a9a5b;
+}
+
+.exit-button {
+    -fx-background-color: #b0a080;
+    -fx-text-fill: #3a3a2a;
+    -fx-font-size: 12px;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.exit-button:hover {
+    -fx-background-color: #a09070;
+}
+
+.register-button {
+    -fx-background-color: #e8e0c0;
+    -fx-text-fill: #4a5e2a;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 8 18 8 18;
+    -fx-border-color: #b0b880;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+}
+
+.register-button:hover {
+    -fx-background-color: #d8d0a8;
+    -fx-border-color: #8a9a5b;
+}
+
+.exit-small-button {
+    -fx-background-color: #c0614a;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+    -fx-min-width: 30;
+    -fx-min-height: 30;
+    -fx-padding: 4 8 4 8;
+}
+
+.exit-small-button:hover {
+    -fx-background-color: #a0513a;
+}
+
+/* ---- Form elements ---- */
+.form-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4a5e2a;
+}
+
+.field-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #5a6a3a;
+    -fx-font-weight: bold;
+}
+
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #b0b880;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 7 10 7 10;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused {
+    -fx-border-color: #6b7c3a;
+    -fx-effect: dropshadow(gaussian, rgba(107,124,58,0.3), 4, 0, 0, 0);
+}
+
+.text-area {
+    -fx-background-color: white;
+    -fx-border-color: #b0b880;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-font-size: 13px;
+}
+
+.text-area:focused {
+    -fx-border-color: #6b7c3a;
+}
+
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #b0b880;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.combo-box:focused {
+    -fx-border-color: #6b7c3a;
+}
+
+.date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #b0b880;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+/* ---- Labels ---- */
+.error-label {
+    -fx-text-fill: #c0392b;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.success-label {
+    -fx-text-fill: #27ae60;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.info-label {
+    -fx-text-fill: #7a6a2a;
+    -fx-font-size: 12px;
+    -fx-font-style: italic;
+}
+
+/* ---- Task Board ---- */
+.board-scroll {
+    -fx-background-color: #eeead8;
+    -fx-background: #eeead8;
+}
+
+.board-scroll > .viewport {
+    -fx-background-color: #eeead8;
+}
+
+.task-flow {
+    -fx-background-color: transparent;
+}
+
+.no-tasks-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #8a9a6a;
+    -fx-font-style: italic;
+    -fx-padding: 20;
+}
+
+/* ---- Task Cards ---- */
+.task-card {
+    -fx-background-color: white;
+    -fx-border-color: #c8c8a0;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 6, 0, 0, 2);
+}
+
+.task-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(107,124,58,0.3), 10, 0, 0, 3);
+    -fx-border-color: #8a9a5b;
+}
+
+.task-card-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3a4a1a;
+}
+
+.task-card-desc {
+    -fx-font-size: 12px;
+    -fx-text-fill: #6a7a5a;
+}
+
+.task-card-meta {
+    -fx-font-size: 11px;
+    -fx-text-fill: #8a9a7a;
+}
+
+.task-status-badge {
+    -fx-background-radius: 12;
+    -fx-padding: 3 10 3 10;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+/* ---- Tables ---- */
+.data-table {
+    -fx-background-color: white;
+    -fx-border-color: #c8c8a0;
+    -fx-border-radius: 4;
+}
+
+.data-table .column-header {
+    -fx-background-color: #d8deb0;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3a4a1a;
+}
+
+.data-table .table-row-cell:odd {
+    -fx-background-color: #f5f2e8;
+}
+
+.data-table .table-row-cell:even {
+    -fx-background-color: white;
+}
+
+.data-table .table-row-cell:selected {
+    -fx-background-color: #c0cc80;
+}
+
+/* ---- Chart ---- */
+.report-chart {
+    -fx-background-color: transparent;
+}
+
+.report-chart .chart-plot-background {
+    -fx-background-color: #fafaf0;
+}
+
+/* ---- Separator ---- */
+.separator .line {
+    -fx-border-color: #c8c8a0;
+}
+
+/* ---- ScrollBar ---- */
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #b0b880;
+    -fx-background-radius: 4;
+}
+
+.scroll-bar:vertical .track,
+.scroll-bar:horizontal .track {
+    -fx-background-color: #e8e4d0;
+}

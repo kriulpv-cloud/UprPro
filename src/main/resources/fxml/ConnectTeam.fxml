@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="440.0"
+            styleClass="root-pane"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.detask.controller.ConnectTeamController">
+
+    <VBox spacing="16"
+          AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+        <padding><Insets top="30" bottom="30" left="40" right="40"/></padding>
+
+        <Label text="Подключиться к команде" styleClass="form-title"/>
+        <Separator/>
+
+        <Label fx:id="noTeamsLabel" 
+               text="Команд пока нет. Создайте команду на стартовой странице."
+               styleClass="info-label" 
+               visible="false" 
+               wrapText="true"/>
+
+        <Label text="Выберите команду:" styleClass="field-label"/>
+        <ComboBox fx:id="teamCombo" 
+                  promptText="Выберите команду из списка" 
+                  styleClass="combo-box" 
+                  maxWidth="Infinity"/>
+
+        <Label text="Ваша почта:" styleClass="field-label"/>
+        <TextField fx:id="emailField" promptText="example@mail.com" styleClass="text-field"/>
+
+        <Label text="Пароль:" styleClass="field-label"/>
+        <PasswordField fx:id="passwordField" promptText="Введите пароль" styleClass="text-field"/>
+
+        <Label fx:id="errorLabel" styleClass="error-label" visible="false" wrapText="true"/>
+
+        <Region VBox.vgrow="ALWAYS"/>
+
+        <HBox spacing="12" alignment="CENTER_RIGHT">
+            <Button text="Отмена" onAction="#cancel" styleClass="secondary-button" prefWidth="100" prefHeight="36"/>
+            <Button text="Войти" onAction="#connect" styleClass="primary-button" prefWidth="120" prefHeight="36"/>
+        </HBox>
+    </VBox>
+</AnchorPane>

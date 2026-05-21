@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane prefHeight="320.0" prefWidth="420.0"
+            styleClass="root-pane"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.detask.controller.EditTaskController">
+
+    <VBox spacing="16"
+          AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+        <padding><Insets top="28" bottom="28" left="36" right="36"/></padding>
+
+        <Label text="Редактировать задачу" styleClass="form-title"/>
+        <Separator/>
+
+        <Label fx:id="infoLabel" styleClass="info-label" visible="false" wrapText="true"/>
+
+        <Label text="Задача:" styleClass="field-label"/>
+        <ComboBox fx:id="taskCombo" promptText="Выберите задачу"
+                  styleClass="combo-box" maxWidth="Infinity"/>
+
+        <Label text="Новый статус:" styleClass="field-label"/>
+        <ComboBox fx:id="statusCombo" promptText="Выберите статус"
+                  styleClass="combo-box" maxWidth="Infinity"/>
+
+        <Label fx:id="errorLabel" styleClass="error-label" visible="false" wrapText="true"/>
+
+        <Region VBox.vgrow="ALWAYS"/>
+
+        <HBox spacing="12" alignment="CENTER_RIGHT">
+            <Button text="Отмена"    onAction="#cancel"      styleClass="secondary-button" prefWidth="100" prefHeight="36"/>
+            <Button text="Сохранить" onAction="#saveChanges" styleClass="primary-button"   prefWidth="120" prefHeight="36"/>
+        </HBox>
+    </VBox>
+</AnchorPane>

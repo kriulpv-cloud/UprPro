@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane prefHeight="460.0" prefWidth="440.0"
+            styleClass="root-pane"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.detask.controller.RegisterMemberController">
+
+    <VBox spacing="14"
+          AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+        <padding><Insets top="28" bottom="28" left="36" right="36"/></padding>
+
+        <Label text="Регистрация участника" styleClass="form-title"/>
+        <Separator/>
+
+        <Label text="Выберите команду:" styleClass="field-label"/>
+        <ComboBox fx:id="teamCombo"
+                  promptText="Выберите команду"
+                  styleClass="combo-box"
+                  maxWidth="Infinity"/>
+
+        <Label text="Ваше имя:" styleClass="field-label"/>
+        <TextField fx:id="nameField"
+                   promptText="Введите ваше имя"
+                   styleClass="text-field"/>
+
+        <Label text="Ваша почта:" styleClass="field-label"/>
+        <TextField fx:id="emailField"
+                   promptText="example@mail.com"
+                   styleClass="text-field"/>
+
+        <Label text="Придумайте пароль:" styleClass="field-label"/>
+        <PasswordField fx:id="passwordField"
+                       promptText="Минимум 4 символа"
+                       styleClass="text-field"/>
+
+        <Label text="Повторите пароль:" styleClass="field-label"/>
+        <PasswordField fx:id="confirmPasswordField"
+                       promptText="Повторите пароль"
+                       styleClass="text-field"/>
+
+        <Label fx:id="errorLabel"   styleClass="error-label"   visible="false" wrapText="true"/>
+        <Label fx:id="successLabel" styleClass="success-label" visible="false" wrapText="true"/>
+
+        <Region VBox.vgrow="ALWAYS"/>
+
+        <HBox spacing="12" alignment="CENTER_RIGHT">
+            <Button text="Отмена"
+                    onAction="#cancel"
+                    styleClass="secondary-button"
+                    prefWidth="100" prefHeight="36"/>
+            <Button text="Зарегистрироваться"
+                    onAction="#register"
+                    styleClass="primary-button"
+                    prefWidth="180" prefHeight="36"/>
+        </HBox>
+    </VBox>
+</AnchorPane>

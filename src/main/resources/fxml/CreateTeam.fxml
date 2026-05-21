@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane prefHeight="340.0" prefWidth="420.0"
+            styleClass="root-pane"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.detask.controller.CreateTeamController">
+
+    <VBox spacing="16"
+          AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+        <padding><Insets top="30" bottom="30" left="40" right="40"/></padding>
+
+        <Label text="Создать команду" styleClass="form-title"/>
+        <Separator/>
+
+        <Label text="Название команды:" styleClass="field-label"/>
+        <TextField fx:id="teamNameField" promptText="Введите название команды" styleClass="text-field"/>
+
+        <Label text="Ваша почта:" styleClass="field-label"/>
+        <TextField fx:id="emailField" promptText="example@mail.com" styleClass="text-field"/>
+
+        <Label fx:id="errorLabel" styleClass="error-label" visible="false" wrapText="true"/>
+
+        <Region VBox.vgrow="ALWAYS"/>
+
+        <HBox spacing="12" alignment="CENTER_RIGHT">
+            <Button text="Отмена" onAction="#cancel" styleClass="secondary-button" prefWidth="100" prefHeight="36"/>
+            <Button text="Создать" onAction="#createTeam" styleClass="primary-button" prefWidth="120" prefHeight="36"/>
+        </HBox>
+    </VBox>
+</AnchorPane>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane prefHeight="680.0" prefWidth="1100.0"
+            styleClass="root-pane"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.detask.controller.MainBoardController">
+
+    <top>
+        <VBox styleClass="nav-bar">
+            <HBox alignment="CENTER_LEFT" spacing="12" styleClass="brand-row">
+                <padding><Insets top="8" bottom="8" left="16" right="16"/></padding>
+                <StackPane prefWidth="36" prefHeight="36">
+                    <Rectangle width="36" height="36" arcWidth="8" arcHeight="8" fill="#f5f2e8"/>
+                    <Label text="✓" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #5a6e2a;"/>
+                </StackPane>
+                <Label text="DeTask" styleClass="nav-logo"/>
+                <Label text="|" style="-fx-text-fill: #a0b060; -fx-font-size: 18px;"/>
+                <Label fx:id="teamNameLabel" styleClass="nav-team-name"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label fx:id="userInfoLabel" styleClass="nav-user-info"/>
+            </HBox>
+            <HBox spacing="8" styleClass="action-bar">
+                <padding><Insets top="8" bottom="8" left="16" right="16"/></padding>
+                <Button text="+ Создать задачу"      onAction="#openCreateTask"   styleClass="action-button"/>
+                <Button text="Редактировать задачу"  onAction="#openEditTask"     styleClass="action-button"/>
+                <Button text="+ Добавить участника"  onAction="#openAddMember"    styleClass="action-button"/>
+                <Button text="Удалить участника"     onAction="#openRemoveMember" styleClass="action-button-danger"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Участники"  onAction="#openViewMembers" styleClass="nav-button"/>
+                <Button text="Отчётность" onAction="#openReport"      styleClass="nav-button"/>
+                <Button text="Выход"      onAction="#logout"           styleClass="nav-button"/>
+                <Button text="X"          onAction="#exitApp"          styleClass="exit-small-button"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" styleClass="board-scroll">
+            <content>
+                <VBox>
+                    <padding><Insets top="20" bottom="20" left="20" right="20"/></padding>
+                    <Label fx:id="noTasksLabel"
+                           text="Задач пока нет. Нажмите «+ Создать задачу», чтобы добавить первую."
+                           styleClass="no-tasks-label"
+                           visible="false" wrapText="true"/>
+                    <FlowPane fx:id="taskContainer" hgap="16" vgap="16" styleClass="task-flow"/>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+</BorderPane>

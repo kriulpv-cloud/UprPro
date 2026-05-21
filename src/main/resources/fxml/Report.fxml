@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane prefHeight="620.0" prefWidth="760.0"
+            styleClass="root-pane"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.detask.controller.ReportController">
+
+    <VBox spacing="14"
+          AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+        <padding><Insets top="24" bottom="24" left="28" right="28"/></padding>
+
+        <Label text="Отчётность по команде" styleClass="form-title"/>
+        <Separator/>
+
+        <!-- Table -->
+        <TableView fx:id="reportTable" prefHeight="200" styleClass="data-table">
+            <columns>
+                <TableColumn fx:id="emailColumn"      text="Участник"    prefWidth="240"/>
+                <TableColumn fx:id="roleColumn"       text="Роль"        prefWidth="160"/>
+                <TableColumn fx:id="resolvedColumn"   text="Выполнено"   prefWidth="110"/>
+                <TableColumn fx:id="inProgressColumn" text="В работе"    prefWidth="110"/>
+            </columns>
+            <placeholder><Label text="Нет данных" styleClass="field-label"/></placeholder>
+        </TableView>
+
+        <!-- Chart -->
+        <BarChart fx:id="reportChart" VBox.vgrow="ALWAYS" animated="false" styleClass="report-chart">
+            <xAxis><CategoryAxis fx:id="xAxis"/></xAxis>
+            <yAxis><NumberAxis fx:id="yAxis" minorTickVisible="false"/></yAxis>
+        </BarChart>
+
+        <HBox alignment="CENTER_RIGHT">
+            <Button text="Закрыть" onAction="#close" styleClass="secondary-button" prefWidth="100" prefHeight="36"/>
+        </HBox>
+    </VBox>
+</AnchorPane>
